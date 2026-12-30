@@ -144,4 +144,4 @@ Each backbone retains its original license; see the `LICENSE` file in the corres
 
 ## Citation
 
-DOI: 10.1021/acs.jcim.6c03384
+Dong, L.; Jiang, Z.; Wang, B., Evaluating MSA-Derived Evolutionary Information in Enzyme Recommendation for Biocatalytic Reactions. J. Chem. Inf. Model. 2026, 66, 14494-14507.
